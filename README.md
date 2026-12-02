@@ -14,11 +14,11 @@
 
 ## 🚀 Recent Activity  
 <!--START_SECTION:activity-->
-1. 🔨 Pushed 0 commits to [RegionRiders/RegionRiders](https://github.com/RegionRiders/RegionRiders)
-2. 🔨 Pushed 0 commits to [RegionRiders/RegionRiders](https://github.com/RegionRiders/RegionRiders)
-3. 🌱 Created branch `chore/move-to-renovate` in [RegionRiders/RegionRiders](https://github.com/RegionRiders/RegionRiders)
-4. 🔨 Pushed 0 commits to [RegionRiders/RegionRiders](https://github.com/RegionRiders/RegionRiders)
-5. 🔨 Pushed 0 commits to [RegionRiders/RegionRiders](https://github.com/RegionRiders/RegionRiders)
+1. 🔨 Pushed 0 commits to [Danrejk/Praktykanci-Przywitaj_Gdansk](https://github.com/Danrejk/Praktykanci-Przywitaj_Gdansk)
+2. 💪 Opened PR [#22](None) in [Danrejk/Praktykanci-Przywitaj_Gdansk](https://github.com/Danrejk/Praktykanci-Przywitaj_Gdansk)
+3. 🌱 Created branch `feat/frontend-desk-ui` in [Danrejk/Praktykanci-Przywitaj_Gdansk](https://github.com/Danrejk/Praktykanci-Przywitaj_Gdansk)
+4. 🔨 Pushed 0 commits to [Danrejk/Praktykanci-Przywitaj_Gdansk](https://github.com/Danrejk/Praktykanci-Przywitaj_Gdansk)
+5. 🔨 Pushed 0 commits to [Danrejk/Praktykanci-Przywitaj_Gdansk](https://github.com/Danrejk/Praktykanci-Przywitaj_Gdansk)
 <!--END_SECTION:activity-->
 
 <a href="https://github.com/anuraghazra/github-readme-stats">

@@ -14,9 +14,9 @@
 
 ## 🚀 Recent Activity  
 <!--START_SECTION:activity-->
-1. 🔨 Pushed 0 commits to [Danrejk/Praktykanci-Przywitaj_Gdansk](https://github.com/Danrejk/Praktykanci-Przywitaj_Gdansk)
-2. 💪 Opened PR [#22](None) in [Danrejk/Praktykanci-Przywitaj_Gdansk](https://github.com/Danrejk/Praktykanci-Przywitaj_Gdansk)
-3. 🌱 Created branch `feat/frontend-desk-ui` in [Danrejk/Praktykanci-Przywitaj_Gdansk](https://github.com/Danrejk/Praktykanci-Przywitaj_Gdansk)
+1. 🌱 Created branch `docs/readme` in [Danrejk/Praktykanci-Przywitaj_Gdansk](https://github.com/Danrejk/Praktykanci-Przywitaj_Gdansk)
+2. 🔨 Pushed 0 commits to [Danrejk/Praktykanci-Przywitaj_Gdansk](https://github.com/Danrejk/Praktykanci-Przywitaj_Gdansk)
+3. 🔨 Pushed 0 commits to [Danrejk/Praktykanci-Przywitaj_Gdansk](https://github.com/Danrejk/Praktykanci-Przywitaj_Gdansk)
 4. 🔨 Pushed 0 commits to [Danrejk/Praktykanci-Przywitaj_Gdansk](https://github.com/Danrejk/Praktykanci-Przywitaj_Gdansk)
 5. 🔨 Pushed 0 commits to [Danrejk/Praktykanci-Przywitaj_Gdansk](https://github.com/Danrejk/Praktykanci-Przywitaj_Gdansk)
 <!--END_SECTION:activity-->

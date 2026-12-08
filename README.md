@@ -15,10 +15,10 @@
 ## 🚀 Recent Activity  
 <!--START_SECTION:activity-->
 1. 🔨 Pushed 0 commits to [Danrejk/UG-Wstep-do-technologii-Web-LAB](https://github.com/Danrejk/UG-Wstep-do-technologii-Web-LAB)
-2. 🔨 Pushed 0 commits to [Danrejk/UG-Warsztat-Programisty-LAB](https://github.com/Danrejk/UG-Warsztat-Programisty-LAB)
-3. 🔨 Pushed 0 commits to [Danrejk/Praktykanci-Przywitaj_Gdansk](https://github.com/Danrejk/Praktykanci-Przywitaj_Gdansk)
-4. 🌱 Created branch `docs/readme` in [Danrejk/Praktykanci-Przywitaj_Gdansk](https://github.com/Danrejk/Praktykanci-Przywitaj_Gdansk)
-5. 🔨 Pushed 0 commits to [Danrejk/Praktykanci-Przywitaj_Gdansk](https://github.com/Danrejk/Praktykanci-Przywitaj_Gdansk)
+2. 🔨 Pushed 0 commits to [Danrejk/UG-Wstep-do-technologii-Web-LAB](https://github.com/Danrejk/UG-Wstep-do-technologii-Web-LAB)
+3. 🔨 Pushed 0 commits to [Danrejk/UG-Warsztat-Programisty-LAB](https://github.com/Danrejk/UG-Warsztat-Programisty-LAB)
+4. 🔨 Pushed 0 commits to [Danrejk/Praktykanci-Przywitaj_Gdansk](https://github.com/Danrejk/Praktykanci-Przywitaj_Gdansk)
+5. 🌱 Created branch `docs/readme` in [Danrejk/Praktykanci-Przywitaj_Gdansk](https://github.com/Danrejk/Praktykanci-Przywitaj_Gdansk)
 <!--END_SECTION:activity-->
 
 <a href="https://github.com/anuraghazra/github-readme-stats">

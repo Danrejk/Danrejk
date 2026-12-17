@@ -14,10 +14,10 @@
 
 ## 🚀 Recent Activity  
 <!--START_SECTION:activity-->
-1. 🌱 Created branch `main` in [Danrejk/Media-Share-Comms](https://github.com/Danrejk/Media-Share-Comms)
-2. 🔨 Pushed 0 commits to [Danrejk/UG-Wstep-do-technologii-Web-LAB](https://github.com/Danrejk/UG-Wstep-do-technologii-Web-LAB)
-3. 🔨 Pushed 0 commits to [Danrejk/UG-Warsztat-Programisty-LAB](https://github.com/Danrejk/UG-Warsztat-Programisty-LAB)
-4. 🔨 Pushed 0 commits to [Danrejk/UG-Wstep-do-technologii-Web-LAB](https://github.com/Danrejk/UG-Wstep-do-technologii-Web-LAB)
+1. 🔨 Pushed 0 commits to [Danrejk/Media-Share-Comms](https://github.com/Danrejk/Media-Share-Comms)
+2. 🌱 Created branch `main` in [Danrejk/Media-Share-Comms](https://github.com/Danrejk/Media-Share-Comms)
+3. 🔨 Pushed 0 commits to [Danrejk/UG-Wstep-do-technologii-Web-LAB](https://github.com/Danrejk/UG-Wstep-do-technologii-Web-LAB)
+4. 🔨 Pushed 0 commits to [Danrejk/UG-Warsztat-Programisty-LAB](https://github.com/Danrejk/UG-Warsztat-Programisty-LAB)
 5. 🔨 Pushed 0 commits to [Danrejk/UG-Wstep-do-technologii-Web-LAB](https://github.com/Danrejk/UG-Wstep-do-technologii-Web-LAB)
 <!--END_SECTION:activity-->
 

@@ -15,10 +15,10 @@
 ## 🚀 Recent Activity  
 <!--START_SECTION:activity-->
 1. 🔨 Pushed 0 commits to [Danrejk/Media-Share-Comms](https://github.com/Danrejk/Media-Share-Comms)
-2. 🌱 Created branch `main` in [Danrejk/Media-Share-Comms](https://github.com/Danrejk/Media-Share-Comms)
-3. 🔨 Pushed 0 commits to [Danrejk/UG-Wstep-do-technologii-Web-LAB](https://github.com/Danrejk/UG-Wstep-do-technologii-Web-LAB)
-4. 🔨 Pushed 0 commits to [Danrejk/UG-Warsztat-Programisty-LAB](https://github.com/Danrejk/UG-Warsztat-Programisty-LAB)
-5. 🔨 Pushed 0 commits to [Danrejk/UG-Wstep-do-technologii-Web-LAB](https://github.com/Danrejk/UG-Wstep-do-technologii-Web-LAB)
+2. 🔨 Pushed 0 commits to [Danrejk/Media-Share-Comms](https://github.com/Danrejk/Media-Share-Comms)
+3. 🌱 Created branch `feat/v0.1-qol` in [Danrejk/Media-Share-Comms](https://github.com/Danrejk/Media-Share-Comms)
+4. 🔨 Pushed 0 commits to [Danrejk/Media-Share-Comms](https://github.com/Danrejk/Media-Share-Comms)
+5. 🌱 Created branch `main` in [Danrejk/Media-Share-Comms](https://github.com/Danrejk/Media-Share-Comms)
 <!--END_SECTION:activity-->
 
 <a href="https://github.com/anuraghazra/github-readme-stats">

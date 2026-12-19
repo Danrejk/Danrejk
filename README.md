@@ -16,8 +16,8 @@
 <!--START_SECTION:activity-->
 1. 🔨 Pushed 0 commits to [Danrejk/Media-Share-Comms](https://github.com/Danrejk/Media-Share-Comms)
 2. 🔨 Pushed 0 commits to [Danrejk/Media-Share-Comms](https://github.com/Danrejk/Media-Share-Comms)
-3. 💪 Opened PR [#1](None) in [Danrejk/Media-Share-Comms](https://github.com/Danrejk/Media-Share-Comms)
-4. 🔨 Pushed 0 commits to [Danrejk/Media-Share-Comms](https://github.com/Danrejk/Media-Share-Comms)
+3. 🔨 Pushed 0 commits to [Danrejk/Media-Share-Comms](https://github.com/Danrejk/Media-Share-Comms)
+4. 💪 Opened PR [#1](None) in [Danrejk/Media-Share-Comms](https://github.com/Danrejk/Media-Share-Comms)
 5. 🔨 Pushed 0 commits to [Danrejk/Media-Share-Comms](https://github.com/Danrejk/Media-Share-Comms)
 <!--END_SECTION:activity-->
 

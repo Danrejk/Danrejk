@@ -15,10 +15,10 @@
 ## 🚀 Recent Activity  
 <!--START_SECTION:activity-->
 1. 🔨 Pushed 0 commits to [Danrejk/Media-Share-Comms](https://github.com/Danrejk/Media-Share-Comms)
-2. 🌱 Created branch `feat/sci-fi-sounds` in [Danrejk/Media-Share-Comms](https://github.com/Danrejk/Media-Share-Comms)
-3. 🔨 Pushed 0 commits to [Danrejk/Media-Share-Comms](https://github.com/Danrejk/Media-Share-Comms)
-4. 💪 Opened PR [#3](None) in [Danrejk/Media-Share-Comms](https://github.com/Danrejk/Media-Share-Comms)
-5. 🔨 Pushed 0 commits to [Danrejk/Media-Share-Comms](https://github.com/Danrejk/Media-Share-Comms)
+2. 🔨 Pushed 0 commits to [Danrejk/Media-Share-Comms](https://github.com/Danrejk/Media-Share-Comms)
+3. 🌱 Created branch `feat/sci-fi-sounds` in [Danrejk/Media-Share-Comms](https://github.com/Danrejk/Media-Share-Comms)
+4. 🔨 Pushed 0 commits to [Danrejk/Media-Share-Comms](https://github.com/Danrejk/Media-Share-Comms)
+5. 💪 Opened PR [#3](None) in [Danrejk/Media-Share-Comms](https://github.com/Danrejk/Media-Share-Comms)
 <!--END_SECTION:activity-->
 
 <a href="https://github.com/anuraghazra/github-readme-stats">

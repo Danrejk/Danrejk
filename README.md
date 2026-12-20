@@ -14,10 +14,10 @@
 
 ## 🚀 Recent Activity  
 <!--START_SECTION:activity-->
-1. 🌱 Created branch `feat/sci-fi-sounds` in [Danrejk/Media-Share-Comms](https://github.com/Danrejk/Media-Share-Comms)
-2. 🔨 Pushed 0 commits to [Danrejk/Media-Share-Comms](https://github.com/Danrejk/Media-Share-Comms)
-3. 💪 Opened PR [#3](None) in [Danrejk/Media-Share-Comms](https://github.com/Danrejk/Media-Share-Comms)
-4. 🔨 Pushed 0 commits to [Danrejk/Media-Share-Comms](https://github.com/Danrejk/Media-Share-Comms)
+1. 🔨 Pushed 0 commits to [Danrejk/Media-Share-Comms](https://github.com/Danrejk/Media-Share-Comms)
+2. 🌱 Created branch `feat/sci-fi-sounds` in [Danrejk/Media-Share-Comms](https://github.com/Danrejk/Media-Share-Comms)
+3. 🔨 Pushed 0 commits to [Danrejk/Media-Share-Comms](https://github.com/Danrejk/Media-Share-Comms)
+4. 💪 Opened PR [#3](None) in [Danrejk/Media-Share-Comms](https://github.com/Danrejk/Media-Share-Comms)
 5. 🔨 Pushed 0 commits to [Danrejk/Media-Share-Comms](https://github.com/Danrejk/Media-Share-Comms)
 <!--END_SECTION:activity-->
 
